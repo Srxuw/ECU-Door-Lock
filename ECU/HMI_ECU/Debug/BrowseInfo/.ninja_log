@@ -1,0 +1,9 @@
+# ninja log v6
+2	162	7875981090944486	C:/Users/yadou/OneDrive/Desktop/Lectures/Intro to Embedded/ECU/ECU/HMI_ECU/Debug/BrowseInfo/keypad.c.json	694d8ad5f4fb44f5
+163	270	7875981092557624	C:/Users/yadou/OneDrive/Desktop/Lectures/Intro to Embedded/ECU/ECU/HMI_ECU/Debug/BrowseInfo/lcd1602_i2c.c.json	2e851ff6a8ebf94f
+270	379	7875981093631718	C:/Users/yadou/OneDrive/Desktop/Lectures/Intro to Embedded/ECU/ECU/HMI_ECU/Debug/BrowseInfo/main.c.json	c8330203d3349ed4
+379	487	7875981094716929	C:/Users/yadou/OneDrive/Desktop/Lectures/Intro to Embedded/ECU/ECU/HMI_ECU/Debug/BrowseInfo/potentiometer.c.json	450ccd3d6d940000
+487	593	7875981095802486	C:/Users/yadou/OneDrive/Desktop/Lectures/Intro to Embedded/ECU/ECU/HMI_ECU/Debug/BrowseInfo/rgb_states.c.json	54c77850e8a326ae
+594	710	7875981096872127	C:/Users/yadou/OneDrive/Desktop/Lectures/Intro to Embedded/ECU/ECU/HMI_ECU/Debug/BrowseInfo/startup_ewarm.c.json	72cedf8272592e9f
+710	827	7875981098027484	C:/Users/yadou/OneDrive/Desktop/Lectures/Intro to Embedded/ECU/ECU/HMI_ECU/Debug/BrowseInfo/uart.c.json	6e533fa8ef94fd1f
+827	908	7875981099201280	C:/Users/yadou/OneDrive/Desktop/Lectures/Intro to Embedded/ECU/ECU/HMI_ECU/Debug/compile_commands.json	bf62df723dd4e99e

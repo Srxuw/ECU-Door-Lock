@@ -1,0 +1,120 @@
+##IAR Ninja build file
+
+
+#Rules
+rule COMPILER_XCL
+  command = C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\XclFileGenerator.exe $xclcommand -f "$rspfile_name"
+  description = IAR_NEW_TOOL+++COMPILER_XCL+++$in+++C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\XclFileGenerator.exe $flags
+  rspfile = $rspfile_name
+  rspfile_content = $flags
+
+rule INDEXER
+  command = C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\SourceIndexer.exe $flags
+  depfile = $out.dep
+  description = IAR_NEW_TOOL+++INDEXER+++$out+++C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\SourceIndexer.exe $flags
+
+rule MAKEBROWSE
+  command = C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\makeBrowseData.exe $flags
+  description = IAR_NEW_TOOL+++MAKEBROWSE+++$out+++C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\makeBrowseData.exe $flags
+
+rule PDBLINK
+  command = C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\PbdLink.exe $flags
+  description = IAR_NEW_TOOL+++PDBLINK+++$out+++C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\common\bin\PbdLink.exe $flags
+
+
+
+#Build steps
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\buzzer.xcl : COMPILER_XCL 
+  xclcommand = -source_file D$:\IAM\ControllerSide\HAL\buzzer.c -xcl_file D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\buzzer.xcl -macro_file D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\buzzer.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = D$:\IAM\ControllerSide\HAL\buzzer.c -D PART_TM4C123GH6PM -o D$:\IAM\ControllerSide\Debug\Obj\HAL --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -Ol --predef_macros D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\buzzer.tmp
+  rspfile_name = D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\buzzer.xcl.rsp
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\led.xcl : COMPILER_XCL 
+  xclcommand = -source_file D$:\IAM\ControllerSide\HAL\led.c -xcl_file D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\led.xcl -macro_file D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\led.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = D$:\IAM\ControllerSide\HAL\led.c -D PART_TM4C123GH6PM -o D$:\IAM\ControllerSide\Debug\Obj\HAL --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -Ol --predef_macros D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\led.tmp
+  rspfile_name = D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\led.xcl.rsp
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\motor.xcl : COMPILER_XCL 
+  xclcommand = -source_file D$:\IAM\ControllerSide\HAL\motor.c -xcl_file D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\motor.xcl -macro_file D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\motor.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = D$:\IAM\ControllerSide\HAL\motor.c -D PART_TM4C123GH6PM -o D$:\IAM\ControllerSide\Debug\Obj\HAL --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -Ol --predef_macros D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\motor.tmp
+  rspfile_name = D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\motor.xcl.rsp
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_device.xcl : COMPILER_XCL 
+  xclcommand = -source_file D$:\IAM\ControllerSide\HAL\uart_device.c -xcl_file D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_device.xcl -macro_file D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_device.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = D$:\IAM\ControllerSide\HAL\uart_device.c -D PART_TM4C123GH6PM -o D$:\IAM\ControllerSide\Debug\Obj\HAL --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -Ol --predef_macros D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_device.tmp
+  rspfile_name = D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_device.xcl.rsp
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_service.xcl : COMPILER_XCL 
+  xclcommand = -source_file D$:\IAM\ControllerSide\HAL\uart_service.c -xcl_file D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_service.xcl -macro_file D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_service.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = D$:\IAM\ControllerSide\HAL\uart_service.c -D PART_TM4C123GH6PM -o D$:\IAM\ControllerSide\Debug\Obj\HAL --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -Ol --predef_macros D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_service.tmp
+  rspfile_name = D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_service.xcl.rsp
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\Service\storage.xcl : COMPILER_XCL 
+  xclcommand = -source_file D$:\IAM\ControllerSide\Service\storage.c -xcl_file D$:\IAM\ControllerSide\Debug\BrowseInfo\Service\storage.xcl -macro_file D$:\IAM\ControllerSide\Debug\BrowseInfo\Service\storage.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = D$:\IAM\ControllerSide\Service\storage.c -D PART_TM4C123GH6PM -o D$:\IAM\ControllerSide\Debug\Obj\Service --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -Ol --predef_macros D$:\IAM\ControllerSide\Debug\BrowseInfo\Service\storage.tmp
+  rspfile_name = D$:\IAM\ControllerSide\Debug\BrowseInfo\Service\storage.xcl.rsp
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\main.xcl : COMPILER_XCL 
+  xclcommand = -source_file D$:\IAM\ControllerSide\main.c -xcl_file D$:\IAM\ControllerSide\Debug\BrowseInfo\main.xcl -macro_file D$:\IAM\ControllerSide\Debug\BrowseInfo\main.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = D$:\IAM\ControllerSide\main.c -D PART_TM4C123GH6PM -o D$:\IAM\ControllerSide\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -Ol --predef_macros D$:\IAM\ControllerSide\Debug\BrowseInfo\main.tmp
+  rspfile_name = D$:\IAM\ControllerSide\Debug\BrowseInfo\main.xcl.rsp
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\startup_ewarm.xcl : COMPILER_XCL 
+  xclcommand = -source_file D$:\IAM\ControllerSide\startup_ewarm.c -xcl_file D$:\IAM\ControllerSide\Debug\BrowseInfo\startup_ewarm.xcl -macro_file D$:\IAM\ControllerSide\Debug\BrowseInfo\startup_ewarm.tmp -icc_path "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\bin\iccarm.exe"
+  flags = D$:\IAM\ControllerSide\startup_ewarm.c -D PART_TM4C123GH6PM -o D$:\IAM\ControllerSide\Debug\Obj\ --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 -e --fpu=VFPv4_sp --dlib_config "C$:\Program$ Files\IAR$ Systems\Embedded$ Workbench$ 9.0\arm\inc\c\DLib_Config_Normal.h" -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -Ol --predef_macros D$:\IAM\ControllerSide\Debug\BrowseInfo\startup_ewarm.tmp
+  rspfile_name = D$:\IAM\ControllerSide\Debug\BrowseInfo\startup_ewarm.xcl.rsp
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\buzzer.pbi : INDEXER D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\buzzer.xcl |  $
+D$:\IAM\ControllerSide\HAL\buzzer.c
+  flags = -out=D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\buzzer.pbi -f D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\buzzer.xcl
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\led.pbi : INDEXER D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\led.xcl |  $
+D$:\IAM\ControllerSide\HAL\led.c
+  flags = -out=D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\led.pbi -f D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\led.xcl
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\motor.pbi : INDEXER D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\motor.xcl |  $
+D$:\IAM\ControllerSide\HAL\motor.c
+  flags = -out=D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\motor.pbi -f D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\motor.xcl
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_device.pbi : INDEXER D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_device.xcl |  $
+D$:\IAM\ControllerSide\HAL\uart_device.c
+  flags = -out=D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_device.pbi -f D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_device.xcl
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_service.pbi : INDEXER D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_service.xcl |  $
+D$:\IAM\ControllerSide\HAL\uart_service.c
+  flags = -out=D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_service.pbi -f D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_service.xcl
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\Service\storage.pbi : INDEXER D$:\IAM\ControllerSide\Debug\BrowseInfo\Service\storage.xcl |  $
+D$:\IAM\ControllerSide\Service\storage.c
+  flags = -out=D$:\IAM\ControllerSide\Debug\BrowseInfo\Service\storage.pbi -f D$:\IAM\ControllerSide\Debug\BrowseInfo\Service\storage.xcl
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\main.pbi : INDEXER D$:\IAM\ControllerSide\Debug\BrowseInfo\main.xcl |  $
+D$:\IAM\ControllerSide\main.c
+  flags = -out=D$:\IAM\ControllerSide\Debug\BrowseInfo\main.pbi -f D$:\IAM\ControllerSide\Debug\BrowseInfo\main.xcl
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\startup_ewarm.pbi : INDEXER D$:\IAM\ControllerSide\Debug\BrowseInfo\startup_ewarm.xcl |  $
+D$:\IAM\ControllerSide\startup_ewarm.c
+  flags = -out=D$:\IAM\ControllerSide\Debug\BrowseInfo\startup_ewarm.pbi -f D$:\IAM\ControllerSide\Debug\BrowseInfo\startup_ewarm.xcl
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide.pbw : MAKEBROWSE D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide.pbd
+  flags = D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide.pbd -output D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide.pbw
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide_part0.pbi : PDBLINK D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\buzzer.pbi |  $
+D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\led.pbi $
+D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\motor.pbi
+  flags = -M D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide_part0.pbi D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\buzzer.pbi D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\led.pbi D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\motor.pbi
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide_part1.pbi : PDBLINK D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_device.pbi |  $
+D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_service.pbi $
+D$:\IAM\ControllerSide\Debug\BrowseInfo\Service\storage.pbi
+  flags = -M D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide_part1.pbi D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_device.pbi D$:\IAM\ControllerSide\Debug\BrowseInfo\HAL\uart_service.pbi D$:\IAM\ControllerSide\Debug\BrowseInfo\Service\storage.pbi
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide_part2.pbi : PDBLINK D$:\IAM\ControllerSide\Debug\BrowseInfo\main.pbi |  $
+D$:\IAM\ControllerSide\Debug\BrowseInfo\startup_ewarm.pbi
+  flags = -M D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide_part2.pbi D$:\IAM\ControllerSide\Debug\BrowseInfo\main.pbi D$:\IAM\ControllerSide\Debug\BrowseInfo\startup_ewarm.pbi
+
+build D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide.pbd : PDBLINK D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide_part0.pbi |  $
+D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide_part1.pbi $
+D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide_part2.pbi
+  flags = -M D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide.pbd D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide_part0.pbi D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide_part1.pbi D$:\IAM\ControllerSide\Debug\BrowseInfo\controllerSide_part2.pbi
+

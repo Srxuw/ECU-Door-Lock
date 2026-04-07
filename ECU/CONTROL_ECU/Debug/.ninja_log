@@ -1,0 +1,17 @@
+# ninja log v5
+3	250	7874390815885823	D:/IAM/ControllerSide/Debug/Obj/HAL/uart_device.o	e75532f9dfc161c1
+3	218	7874400877181360	D:/IAM/ControllerSide/Debug/Obj/main.o	a86fc570a76d5414
+25	357	7874390816950710	D:/IAM/ControllerSide/Debug/Obj/HAL/motor.o	9fa166c65d0a6375
+311	494	7874390818349878	D:/IAM/ControllerSide/Debug/Obj/Service/storage.o	b352ac5deae807c7
+35	434	7874390817480772	D:/IAM/ControllerSide/Debug/Obj/HAL/buzzer.o	52f5deae0b939329
+422	534	7874390818754700	D:/IAM/ControllerSide/Debug/Obj/HAL/uart_service.o	b58a9a3a56f47aab
+16	300	7874390816385485	D:/IAM/ControllerSide/Debug/Obj/HAL/led.o	d4322c9035ba3092
+229	329	7874400878335849	D:/IAM/ControllerSide/Debug/Exe/controllerSide.out	e574759214e73775
+260	411	7874390817490770	D:/IAM/ControllerSide/Debug/Obj/startup_ewarm.o	18f581b2ca5078c1
+1090	1238	7874339187079190	D:/IAM/ControllerSide/Debug/List/controllerSide.map	3d0e9c8709e3d80a
+3	140	7874402067110408	D:/IAM/ControllerSide/Debug/Obj/main.o	a86fc570a76d5414
+150	247	7874402068204366	D:/IAM/ControllerSide/Debug/Exe/controllerSide.out	e574759214e73775
+2	155	7874406300902993	D:/IAM/ControllerSide/Debug/Obj/main.o	a86fc570a76d5414
+164	256	7874406301953509	D:/IAM/ControllerSide/Debug/Exe/controllerSide.out	e574759214e73775
+2	231	7874410618751411	D:/IAM/ControllerSide/Debug/Obj/main.o	a86fc570a76d5414
+239	328	7874410619764467	D:/IAM/ControllerSide/Debug/Exe/controllerSide.out	e574759214e73775

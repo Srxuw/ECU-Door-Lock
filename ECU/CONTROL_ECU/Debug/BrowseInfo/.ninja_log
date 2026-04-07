@@ -1,0 +1,22 @@
+# ninja log v5
+48	379	7871867160000000	D:/IAM/ControllerSide/Debug/BrowseInfo/main.xcl	b07e96e3ab69346d
+482	643	7871867160000000	D:/IAM/ControllerSide/Debug/BrowseInfo/HAL/uart_service.xcl	62569d6e6cbc4ed7
+296	466	7871867160000000	D:/IAM/ControllerSide/Debug/BrowseInfo/Service/storage.xcl	7919617b13b93f91
+3	77	7874410565907621	D:/IAM/ControllerSide/Debug/BrowseInfo/main.pbi	e8973420dfbe5ea9
+89	174	7874390669581256	D:/IAM/ControllerSide/Debug/BrowseInfo/HAL/uart_device.pbi	8ab616b620ef3570
+180	233	7874390670139806	D:/IAM/ControllerSide/Debug/BrowseInfo/controllerSide_part1.pbi	40520a14418f57f7
+14	281	7871867160000000	D:/IAM/ControllerSide/Debug/BrowseInfo/HAL/motor.xcl	4d64d03a6bf5d7c
+28	350	7871867160000000	D:/IAM/ControllerSide/Debug/BrowseInfo/HAL/led.xcl	3148f79aaed42113
+124	165	7874410566797798	D:/IAM/ControllerSide/Debug/BrowseInfo/controllerSide.pbd	e0f5e3da7096f8d8
+173	619	7874410571119709	D:/IAM/ControllerSide/Debug/BrowseInfo/controllerSide.pbw	d02ad47149a2c5ea
+2	310	7871867160000000	D:/IAM/ControllerSide/Debug/BrowseInfo/HAL/buzzer.xcl	7827001a28b23184
+41	365	7873281710411914	D:/IAM/ControllerSide/Debug/BrowseInfo/HAL/buzzer.pbi	962eba9116ceb999
+21	378	7873281710411914	D:/IAM/ControllerSide/Debug/BrowseInfo/HAL/led.pbi	2d4f25048ab53b01
+105	205	7874390669756409	D:/IAM/ControllerSide/Debug/BrowseInfo/startup_ewarm.pbi	cf5bd7f3a2c585b2
+17	96	7874390668757011	D:/IAM/ControllerSide/Debug/BrowseInfo/HAL/uart_service.pbi	2ecc34a3d13ff651
+198	226	7874390670119812	D:/IAM/ControllerSide/Debug/BrowseInfo/controllerSide_part0.pbi	376067f4dece1cb8
+10	192	7874390669736411	D:/IAM/ControllerSide/Debug/BrowseInfo/HAL/motor.pbi	4e1f87d5b748b2f2
+25	113	7874390668847329	D:/IAM/ControllerSide/Debug/BrowseInfo/Service/storage.pbi	a09678a9441112e7
+84	117	7874410566323651	D:/IAM/ControllerSide/Debug/BrowseInfo/controllerSide_part2.pbi	345c469983e80453
+4	278	7873377600000000	D:/IAM/ControllerSide/Debug/BrowseInfo/HAL/uart_device.xcl	c53f0ef0286e2976
+2	146	7874327440000000	D:/IAM/ControllerSide/Debug/BrowseInfo/startup_ewarm.xcl	64696e4d5fcee2a5

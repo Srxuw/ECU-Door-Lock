@@ -1,0 +1,63 @@
+##IAR Ninja build file
+
+
+#Rules
+rule COMPDB_GEN
+  command = C$:\iar\ewarm-9.70.1\common\bin\ClangdCompDbGenerator.exe $gencommand -f "$rspfile_name"
+  description = Building $out...
+  rspfile = $rspfile_name
+  rspfile_content = $flags
+
+rule COMPDB_LINK
+  command = C$:\iar\ewarm-9.70.1\common\bin\ClangdCompDbLinker.exe -f "$rspfile_name"
+  description = Building $out...
+  rspfile = $rspfile_name
+  rspfile_content = $flags
+
+
+
+#Build steps
+build C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\keypad.c.json : COMPDB_GEN 
+    flags = C$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\keypad.c" -D PART_TM4C123GH6PM -o "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\Obj\\" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 --fpu=VFPv4_sp --dlib_config C$:\iar\ewarm-9.70.1\arm\inc\c\DLib_Config_Normal.h -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\driverlib\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -On -e
+    gencommand = -output_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\keypad.c.json" -icc_path C$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe -source_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\keypad.c" -work_dir "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU" -keyword_map_path C$:\iar\ewarm-9.70.1\common\config\ClangdConfig.json -object_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\Obj\keypad.o"
+    rspfile_name = C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\keypad.c.json.rsp
+
+build C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\lcd1602_i2c.c.json : COMPDB_GEN 
+    flags = C$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\lcd1602_i2c.c" -D PART_TM4C123GH6PM -o "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\Obj\\" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 --fpu=VFPv4_sp --dlib_config C$:\iar\ewarm-9.70.1\arm\inc\c\DLib_Config_Normal.h -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\driverlib\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -On -e
+    gencommand = -output_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\lcd1602_i2c.c.json" -icc_path C$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe -source_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\lcd1602_i2c.c" -work_dir "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU" -keyword_map_path C$:\iar\ewarm-9.70.1\common\config\ClangdConfig.json -object_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\Obj\lcd1602_i2c.o"
+    rspfile_name = C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\lcd1602_i2c.c.json.rsp
+
+build C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\main.c.json : COMPDB_GEN 
+    flags = C$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\main.c" -D PART_TM4C123GH6PM -o "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\Obj\\" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 --fpu=VFPv4_sp --dlib_config C$:\iar\ewarm-9.70.1\arm\inc\c\DLib_Config_Normal.h -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\driverlib\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -On -e
+    gencommand = -output_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\main.c.json" -icc_path C$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe -source_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\main.c" -work_dir "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU" -keyword_map_path C$:\iar\ewarm-9.70.1\common\config\ClangdConfig.json -object_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\Obj\main.o"
+    rspfile_name = C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\main.c.json.rsp
+
+build C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\potentiometer.c.json : COMPDB_GEN 
+    flags = C$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\potentiometer.c" -D PART_TM4C123GH6PM -o "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\Obj\\" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 --fpu=VFPv4_sp --dlib_config C$:\iar\ewarm-9.70.1\arm\inc\c\DLib_Config_Normal.h -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\driverlib\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -On -e
+    gencommand = -output_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\potentiometer.c.json" -icc_path C$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe -source_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\potentiometer.c" -work_dir "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU" -keyword_map_path C$:\iar\ewarm-9.70.1\common\config\ClangdConfig.json -object_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\Obj\potentiometer.o"
+    rspfile_name = C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\potentiometer.c.json.rsp
+
+build C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\rgb_states.c.json : COMPDB_GEN 
+    flags = C$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\rgb_states.c" -D PART_TM4C123GH6PM -o "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\Obj\\" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 --fpu=VFPv4_sp --dlib_config C$:\iar\ewarm-9.70.1\arm\inc\c\DLib_Config_Normal.h -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\driverlib\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -On -e
+    gencommand = -output_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\rgb_states.c.json" -icc_path C$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe -source_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\rgb_states.c" -work_dir "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU" -keyword_map_path C$:\iar\ewarm-9.70.1\common\config\ClangdConfig.json -object_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\Obj\rgb_states.o"
+    rspfile_name = C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\rgb_states.c.json.rsp
+
+build C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\startup_ewarm.c.json : COMPDB_GEN 
+    flags = C$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\startup_ewarm.c" -D PART_TM4C123GH6PM -o "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\Obj\\" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 --fpu=VFPv4_sp --dlib_config C$:\iar\ewarm-9.70.1\arm\inc\c\DLib_Config_Normal.h -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\driverlib\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -On -e
+    gencommand = -output_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\startup_ewarm.c.json" -icc_path C$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe -source_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\startup_ewarm.c" -work_dir "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU" -keyword_map_path C$:\iar\ewarm-9.70.1\common\config\ClangdConfig.json -object_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\Obj\startup_ewarm.o"
+    rspfile_name = C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\startup_ewarm.c.json.rsp
+
+build C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\uart.c.json : COMPDB_GEN 
+    flags = C$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\uart.c" -D PART_TM4C123GH6PM -o "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\Obj\\" --no_cse --no_unroll --no_inline --no_code_motion --no_tbaa --no_clustering --no_scheduling --debug --endian=little --cpu=Cortex-M4 --fpu=VFPv4_sp --dlib_config C$:\iar\ewarm-9.70.1\arm\inc\c\DLib_Config_Normal.h -I C$:\ti\TivaWare_C_Series-2.2.0.295\inc\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\driverlib\ -I C$:\ti\TivaWare_C_Series-2.2.0.295\ -On -e
+    gencommand = -output_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\uart.c.json" -icc_path C$:\iar\ewarm-9.70.1\arm\bin\iccarm.exe -source_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\uart.c" -work_dir "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU" -keyword_map_path C$:\iar\ewarm-9.70.1\common\config\ClangdConfig.json -object_file "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\Obj\uart.o"
+    rspfile_name = C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\uart.c.json.rsp
+
+build C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\compile_commands.json : COMPDB_LINK C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\keypad.c.json | C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\lcd1602_i2c.c.json $
+ C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\main.c.json $
+ C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\potentiometer.c.json $
+ C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\rgb_states.c.json $
+ C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\startup_ewarm.c.json $
+ C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\uart.c.json
+    flags = -o "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\compile_commands.json" "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\keypad.c.json" "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\lcd1602_i2c.c.json" "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\main.c.json" "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\potentiometer.c.json" "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\rgb_states.c.json" "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\startup_ewarm.c.json" "C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\BrowseInfo\uart.c.json"
+    rspfile_name = C$:\Users\yadou\OneDrive\Desktop\Lectures\Intro$ to$ Embedded\ECU\ECU\HMI_ECU\Debug\compile_commands.json.rsp
+
